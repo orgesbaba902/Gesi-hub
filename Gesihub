@@ -1,0 +1,11 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+
+local Window = Library.CreateLib("Gesi hub", "DarkTheme")
+
+local Tab = Window:NewTab("steal a brainrot")
+
+local Section = Tab:NewSection("sub and like")
+
+Section:NewButton("ButtonText", "ButtonInfo", function()
+    print("Clicked")
+end)
